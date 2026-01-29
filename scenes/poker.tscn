@@ -1,0 +1,51 @@
+[gd_scene load_steps=2 format=3 uid="uid://cf1w8t0jod7qs"]
+
+[ext_resource type="Script" uid="uid://dmvbvfwkublyc" path="res://scripts/poker.gd" id="1_qoub5"]
+
+[node name="Poker" type="Node2D"]
+script = ExtResource("1_qoub5")
+
+[node name="UI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="DealButton" type="Button" parent="UI"]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 169.0
+offset_right = 135.0
+offset_bottom = 196.0
+
+[node name="DrawButton" type="Button" parent="UI"]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 175.0
+offset_right = 246.0
+offset_bottom = 198.0
+
+[node name="MainMenuButton" type="Button" parent="UI"]
+layout_mode = 0
+offset_left = 1065.0
+offset_top = 594.0
+offset_right = 1115.0
+offset_bottom = 623.0
+
+[node name="MoneyLabel" type="Label" parent="UI"]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 12.0
+offset_right = 80.0
+offset_bottom = 35.0
+
+[node name="ResultLabel" type="Label" parent="UI"]
+layout_mode = 0
+offset_left = 275.0
+offset_top = 14.0
+offset_right = 315.0
+offset_bottom = 37.0
+
+[connection signal="pressed" from="UI/DealButton" to="." method="_on_deal_button_pressed"]
+[connection signal="pressed" from="UI/DrawButton" to="." method="_on_draw_button_pressed"]
+[connection signal="pressed" from="UI/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
